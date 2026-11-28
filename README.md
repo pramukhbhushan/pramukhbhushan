@@ -4,7 +4,7 @@ I'm a Senior Computer Science student at the University of Maryland, College Par
 
 ## 🔭 What I'm building
 
-- **[SKY Campus Connect](LINK)**: A full-stack platform that replaces scattered Google Forms with one place for campus organizers and IAHV admins to manage course funding. It covers an 8-step approval workflow with live status, approval queues, bulk reminders, and an AI assistant for organizers, all secured with row-level security. Rolling out to **100+ campuses nationwide** in spring 2027.
+- **[SKY Campus Connect](https://github.com/pramukhbhushan/skycampusconnect)**: A full-stack platform that replaces scattered Google Forms with one place for campus organizers and IAHV admins to manage course funding. It covers an 8-step approval workflow with live status, approval queues, bulk reminders, and an AI assistant for organizers, all secured with row-level security. Rolling out to **100+ campuses nationwide** in spring 2027.
   `Next.js` `TypeScript` `Supabase` `Vercel`
 - **[mini-vllm](https://github.com/pramukhbhushan/mini-vllm)**: A small-scale LLM inference engine in Python, built to learn how serving systems like vLLM work.
 - Currently exploring: video editing and motion graphics with AI.
