@@ -17,7 +17,7 @@ I'm a Senior Computer Science student at the University of Maryland, College Par
 
 * Anthropic Campus Ambassador @ University of Maryland
 * Clay Campus Ambassador Trainee @ University of Maryland
-* President, SKY @ UMD
+* President, SKY @ UMD meditation club
 
 ## 📫 Reach me
 
