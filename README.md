@@ -9,6 +9,10 @@ I'm a Senior Computer Science student at the University of Maryland, College Par
 * [Anchored](https://github.com/pramukhbhushan/Anchored): Built at the University of Maryland AI for Small Business Hackathon (Fall 2026). A website that helps small business owners, like HVAC contractors and corner store owners, access AI agents to grow their businesses. I worked on two of its AI agents: a bookkeeping agent that flags late payments and irregularities and drafts follow-ups, and a marketing agent that generates Instagram, LinkedIn and Facebook posts tailored to each platform. `Next.js` `TypeScript` `Supabase` `Vercel` `OpenRouter`
 * Currently exploring: AI video editing and GTM engineering.
 
+## 🌱 Open Source
+
+* [Repowise](https://github.com/repowise-dev/repowise): Merged a performance fix to the code-ingestion engine ([#5344](https://github.com/repowise-dev/repowise/pull/5344)). I profiled it with cProfile and rewrote an O(n²) docstring lookup as O(n), cutting parse time 60x (6.8s to 0.11s). I also added regression tests on a 5,000-member Swift struct that flag any return to O(n²) parsing in CI. `Python` `pytest` `cProfile`
+
 ## 🎓 Community
 
 * Anthropic Campus Ambassador @ University of Maryland
